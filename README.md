@@ -40,7 +40,7 @@ Answer = F(R, S) − F(L−1, S)
 
 ---
 
-##  Input / 📤 Output
+##  Input /  Output
 
 **input.txt**
 
